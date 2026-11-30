@@ -25,6 +25,7 @@ I have children and I need to think about their future -- and by extension, the 
 We explore a series of questions next, and it will be easy to see how education will fundamentally change.
 
 ### How do children learn?
+
 If you have handled a child under three before, you know that it is almost impossible to get them to listen.
 Every single activity that should be trivial is almost like a small battle.
 My son dislikes showering.
@@ -38,15 +39,17 @@ Or when he misbehaves, we give him timeouts, so he learns that bad behavior lead
 The technical term for this in computer science is reinforcement learning, which has powered much of the recent progress in AI.
 **Humans also learn in a similar way -- through rewards and punishments.**
 
-### What is society's definition of *smart*?
+### What is society's definition of _smart_?
+
 I grew up in Singapore, so I speak from that experience.
 I would think it extends to other cultures as well -- please let me know if it is different in your country!
 Ask someone who is the "smartest" person you know, and people naturally gravitate to the person who is good at science (physics, mathematics, etc.).
-Society seems to have converged onto that definition implicitly, as these are indeed *hard* topics that can only be mastered by a minority, and scarcity has implicit value.
+Society seems to have converged onto that definition implicitly, as these are indeed _hard_ topics that can only be mastered by a minority, and scarcity has implicit value.
 I am not saying that this is the right definition, but this is the definition that our society has converged onto.
 **Society defines "smart" as someone who is good at science (physics, mathematics, etc.).**
 
 ### With the current capabilities of AI, will the definition of smart change?
+
 When I was growing up, the internet was just getting started.
 I still remember having to use a 56k dial-up modem to connect to the internet -- using that meant you couldn't use the phone while you were online!
 I had no access to homework solutions online, which meant that I had to figure everything out with my existing network -- teachers, family, friends.
@@ -64,12 +67,13 @@ When something is made abundant, it is not valued as much.
 **AI has just made intelligence abundant.**
 
 ### Why does this matter?
+
 We established that humans learn through rewards and punishments.
 Telling a child that he or she is "smart" is a reward signal.
 If this reward signal is about to change due to intelligence being abundant, what will it change to?
-Would it switch to being extremely good at using AI to do *something*? What is this something? How do I ensure the human is still doing the thinking? Or is this even a fair expectation in future?
+Would it switch to being extremely good at using AI to do _something_? What is this something? How do I ensure the human is still doing the thinking? Or is this even a fair expectation in future?
 Would it switch to focusing on pottery, baking, or anything that is done by human hands?
-Society needs to give this more thought -- I don't have an answer, but I certainly do not want my kids to not *hear*, not *read*, and not *do*.
+Society needs to give this more thought -- I don't have an answer, but I certainly do not want my kids to not _hear_, not _read_, and not _do_.
 **If you work in education, please start thinking about this.**
 
 ---
