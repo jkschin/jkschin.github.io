@@ -133,7 +133,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # -----------------------------------------------------------------------------
 
 blog_name: blog # blog_name will be displayed in your blog page
-blog_description: i write to synthesize my thoughts
+blog_description: using first principles thinking to explore second-order effects
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
