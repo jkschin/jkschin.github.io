@@ -53,3 +53,63 @@ codeBlocks.forEach(function (codeBlock) {
     wrapper.append(copyButton);
   }
 });
+
+// create element for copy button in blockquotes
+var blockquotes = document.querySelectorAll("blockquote");
+blockquotes.forEach(function (blockquote) {
+  if (blockquote.parentElement && !blockquote.parentElement.closest("blockquote") && !blockquote.closest(".code-display-wrapper")) {
+    var copyButton = document.createElement("button");
+    copyButton.className = "copy";
+    copyButton.type = "button";
+    copyButton.ariaLabel = "Copy quote to clipboard";
+    copyButton.title = "Copy quote";
+    copyButton.innerHTML = '<i class="fa-solid fa-clipboard"></i>';
+
+    copyButton.addEventListener("click", function () {
+      var text = blockquote.innerText.trim();
+      var canonical = document.querySelector('link[rel="canonical"]');
+      var sourceUrl = canonical && canonical.href ? canonical.href : window.location.origin + window.location.pathname;
+      var sourceTitle = document.title.trim();
+      var plainAttribution = sourceTitle ? "\n\n— " + sourceTitle + " (" + sourceUrl + ")" : "\n\n— " + sourceUrl;
+      var plainPayload = text + plainAttribution;
+
+      var escapeHtml = function (str) {
+        return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+      };
+      var htmlLabel = escapeHtml(sourceTitle || sourceUrl);
+      var htmlPayload =
+        "<blockquote>" + blockquote.innerHTML.trim() + '</blockquote><p>— <a href="' + escapeHtml(sourceUrl) + '">' + htmlLabel + "</a></p>";
+
+      var copyPromise;
+      if (window.ClipboardItem && window.navigator.clipboard && window.navigator.clipboard.write) {
+        copyPromise = window.navigator.clipboard.write([
+          new ClipboardItem({
+            "text/plain": new Blob([plainPayload], { type: "text/plain" }),
+            "text/html": new Blob([htmlPayload], { type: "text/html" }),
+          }),
+        ]);
+      } else {
+        copyPromise = window.navigator.clipboard.writeText(plainPayload);
+      }
+
+      Promise.resolve(copyPromise).catch(function () {
+        return window.navigator.clipboard.writeText(plainPayload);
+      });
+
+      copyButton.innerHTML = '<i class="fa-solid fa-clipboard-check"></i>';
+      var waitFor = 3000;
+
+      setTimeout(function () {
+        copyButton.innerHTML = '<i class="fa-solid fa-clipboard"></i>';
+      }, waitFor);
+    });
+
+    var wrapper = document.createElement("div");
+    wrapper.className = "code-display-wrapper";
+
+    const parent = blockquote.parentElement;
+    parent.insertBefore(wrapper, blockquote);
+    wrapper.append(blockquote);
+    wrapper.append(copyButton);
+  }
+});
