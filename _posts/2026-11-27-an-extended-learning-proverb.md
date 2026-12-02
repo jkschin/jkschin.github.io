@@ -76,8 +76,6 @@ Would it switch to focusing on pottery, baking, or anything that is done by huma
 Society needs to give this more thought -- I don't have an answer, but I certainly do not want my kids to not _hear_, not _read_, and not _do_.
 **If you work in education, please start thinking about this.**
 
----
-
 I thought I'd end with some brief research on that proverb above.
 It turns out that the origins are from _Xunzi_, a Chinese scholar.
 
