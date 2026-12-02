@@ -16,7 +16,8 @@ social: false # includes social icons at the bottom of the page
 ---
 
 I am pondering what my next steps should be.
-I earned my Ph.D. and M.Eng. from MIT, and B.Eng. from the Singapore University of Technology and Design.
-My research interests are in machine learning and optimization.
-Previously, I worked at Palantir as a software engineer (dev + delta).
+I earned my **Ph.D. and M.Eng. from MIT**.
+My research interests are in **machine learning and optimization**.
+Previously, I worked at **Palantir** as a software engineer (dev + delta).
+Before that, I did my undergraduate studies at the **Singapore University of Technology and Design**.
 I'm from Singapore.
