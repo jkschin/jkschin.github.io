@@ -12,10 +12,11 @@ profile:
 
 news: false # includes a list of news items
 selected_papers: false # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+social: false # includes social icons at the bottom of the page
 ---
 
 I am pondering what my next steps should be.
-I earned my PhD and MEng from MIT, and BEng from the Singapore University of Technology and Design.
+I earned my Ph.D. and M.Eng. from MIT, and B.Eng. from the Singapore University of Technology and Design.
 My research interests are in machine learning and optimization.
-Previously, I worked at Palantir as a software engineer.
+Previously, I worked at Palantir as a software engineer (dev + delta).
+I'm from Singapore.
