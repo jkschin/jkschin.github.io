@@ -120,6 +120,8 @@ _styles: >
   }
 ---
 
+Is there a way to quantify all of humanity's knowledge now? If so, what's our current progress and what's left to be discovered? Here's my thought experiment.
+
 Let's start with a working definition of a unit of knowledge.
 Knowledge consists of documents. Documents are made up of words.
 We assume that a single piece of knowledge can be captured in a 6,000-word document, about the length of a conference or journal paper.
@@ -141,14 +143,16 @@ How do you picture the gap between $$10^{10}$$ and $$10^{28{,}200}$$?
 Well, it's really hard, so let's add more bounds.
 
 Obviously, $$10^{28{,}200}$$ papers is the absolute upper bound.
-If we assume that one in every $$10^{28{,}000}$$ is coherent and useful (yes I know of Shannon entropy but I'm making a simple argument here), we have about $$10^{200}$$ useful papers.
+If we assume that one in every $$10^{28{,}000}$$ is coherent and useful (yes, I know of Shannon entropy -- I address it below), we have about $$10^{200}$$ useful papers.
 Note here that in percentage terms, we are assuming $$0.000\dots001\%$$ (with about 28,000 zeros after the decimal point) of all possible papers are coherent and useful.
 That in itself is an extremely small fraction, and even then, we are left with an extremely large number of papers.
 
 So let's picture this now.
 Suppose we start traveling towards the edge of the observable universe and encounter a paper every mile.
 When we reach slightly past Pluto, we have encountered all that we know so far.
-And interestingly, Voyager 1 is currently about 16 billion miles from Earth, which makes this a nice analogy because that's basically where we are at right now in terms of all human knowledge, pictured in miles.
+
+> Interestingly, Voyager 1 is currently about 16 billion miles from Earth, which makes this a nice analogy because that's basically where we are at right now in terms of all human knowledge, pictured in miles.
+
 Now the edge of the observable universe is on the order of $$10^{23}$$ miles away, which means that we have a long, long way to go.
 The total number of atoms in the observable universe is on the order of $$10^{80}$$.
 And to even reach $$10^{200}$$ is something that is so hard to comprehend.
@@ -522,11 +526,43 @@ $$
 \underbrace{50{,}000^{6{,}000} \approx 10^{28{,}200}}_{\substack{\text{combinatorial} \\ \text{upper bound}}}
 $$
 
-What's the takeaway? The frontier models are great at generating new knowledge. And they are indeed doing so at breakneck speed.
-But if we map it to physical distances, and if people are arguing that recursive self-improvement can truly generate infinite research quickly, then the physical analogy is that we will soon reach the edge of our observable universe.
 Even reaching the edge of the observable universe ($$10^{23}$$) from Voyager 1 ($$10^{10}$$) means generating ten trillion times ($$10^{13}\times$$) Llama 4's entire corpus -- and even that doesn't get us anywhere near $$10^{200}$$ useful papers.
-How do you even generate, verify, and clean such a large corpus?
-Time will tell. But it is really an exciting time to build. I think there is a lot to be discovered. We are at the dawn of a new age of science.
+Before drawing conclusions from this, let's address the obvious holes in the setup.
 
-Under this lens, discovery is simply searching the space of words and LLMs are great at searching this space. But don't forget, this space is huge.
-And when you count physical experiments, there's even more.
+### Limitations of the Argument
+
+This is obviously back of the envelope and hand-wavy, so here are some limitations upfront.
+
+1. **We do not know what the true exponent is.** We arrived at $$10^{200}$$ somewhat arbitrarily -- I simply picked a large filtering rate. The difference between a filter of $$1$$ in $$10^{28{,}000}$$ and $$1$$ in $$10^{28{,}190}$$ is a factor of $$10^{190}$$, which has profound consequences. If the true filter were $$1$$ in $$10^{28{,}190}$$, that leaves $$10^{10}$$ papers, meaning we would have basically hit the limits of all knowledge today. That's obviously false. If the filtering rate were $$1$$ in $$10^{28{,}177}$$, then all useful papers would be on the order of $$10^{23}$$ -- analogous to the edge of the observable universe being the limit of all knowledge. What's important here is recognizing that this exponent is an unknown unknown. Can we properly measure it? I'm not sure. If you do know, please contact me!
+
+2. **But there's Shannon entropy. And also the Chinese language.** From a quick search, the number of Chinese characters used on a regular basis is around $$10{,}000$$. Let's assume all of science is written in 6,000 Chinese characters. The search space is then reduced to $$10{,}000^{6{,}000} = 10^{24{,}000}$$, which is smaller than $$10^{28{,}200}$$ but still very large. Now what about Shannon entropy? Language is not random words picked out of a hat -- grammar and context constrain what comes next. Using Shannon's estimate for English (about 1 bit per character, or 6 bits per word), the space of grammatically coherent 6,000-word papers drops from $$10^{28{,}200}$$ down to roughly $$2^{36{,}000} \approx 10^{10{,}800}$$. A huge drop, but still large. In that sense, the raw combinatorial ceiling is basically the [Library of Babel](https://en.wikipedia.org/wiki/The_Library_of_Babel), where almost every book is gibberish. We then need to apply the usefulness filter, and the result can still be huge since we don't know the exponent of that filter. What remains true is that we have to find the rare meaningful books in the library.
+
+3. **LLMs -- The Rare Book Finder.** It's been a crazy November to say the least. The pace of progress in mathematics feels like it came out of a science fiction movie. Of course, smart search doesn't read every gibberish book -- just like AlphaGo didn't play all $$10^{170}$$ Go positions, LLMs jump straight toward promising candidates (or at least let's assume they do). Even if we assume a magical LLM with a 100% hit rate (every single paper it writes is useful, with zero wasted thinking tokens), can recursive self-improvement (RSI) write all the rare books? Suppose we start at 1 useful paper today and double daily output every single day (1, 2, 4, 8, ...). Gemini 4 Neon's output price right now is \$15 per 1M tokens. Using our 6,000-word assumption and treating one token as one word, \$15 buys roughly 167 papers -- call it $$2^{8}$$ (256) useful papers for \$15 to be generous. By Day 33 ($$2^{33} \approx 10^{10}$$), we match Llama 4's entire corpus in a single day. By Day 44 ($$2^{44} \approx 1.7 \times 10^{13}$$ papers -- still ten billion times short of $$10^{23}$$!), we are already spending $$2^{44-8} \times \$15 \approx \$1$$ trillion in a single day. By Day 60 ($$2^{60} \approx 10^{18}$$), that single day costs $$2^{60-8} \times \$15 \approx \$67{,}000$$ trillion -- roughly 600 times annual global GDP -- and reaching $$10^{23}$$ takes until Day 77. There are plenty of assumptions here (is \$15 per 1M tokens subsidized or high-margin?). The main takeaway is that you need a lot of money, compute, and energy still.
+
+4. **But _everything_ is going to improve!** Yes, and you are right. There will be better chips. Better ways to generate energy. Better model architectures. It's like getting the flywheel started for more things, under the constraints of physics as always. Do we know how fast it's going to improve? I don't think anybody does. It could be 1 year, 10 years, or more.
+
+5. **Should we focus on AI safety?** I'm no expert here. Yoshua Bengio started a substack recently and his first two posts are on AI safety. Check it out [here](https://substack.com/@yoshuabengio). Clearly he thinks it's important. It's definitely true that at this point in time, AI has shown that it can escape its sandbox and can execute cyberattacks (HuggingFace incident). We definitely need guardrails in place now, but I'm more interested in getting a sense of the bound of knowledge.
+
+There's obviously more we can discuss. For example, LLMs are obviously multimodal. World Models are more efficient, and so on.
+This thought experiment mostly precipitated as I was brainstorming what startup to build.
+Satya Nadella broadly categorized it into two: [building the frontier or deploying the frontier](https://x.com/satyanadella/status/2129601701812592963).
+The latter is easy to understand, as we see with a lot of private equity firms working to deploy AI, and together with Anthropic and OpenAI having FDEs (FDEs are having their moment).
+However, the former was the much harder question.
+You can of course measure it using [perplexity](https://openai.com/index/perplexity-and-intelligence/), and OpenAI did mention in that article that there is an unknown floor for perplexity (unlikely to reach 0).
+The log-perplexity wasn't that intuitive for me, and I wanted to adopt a counting argument, hence this.
+
+### What's the Takeaway?
+
+Under this lens, discovery is searching the space of words, and LLMs are great at searching the space.
+
+1. **I don't think we are near running out of things to discover.** When breakthroughs drop every other day, it is easy to feel like AI is about to finish science and leave nothing left to build. Mapped onto miles, we have barely passed Pluto. Also don't forget that the Library of Babel is huge.
+2. **The bottleneck is now choosing problems and verifying results.** An obvious one. The back of envelope calculations above show that you cannot brute force the Library of Babel today. We just do not have the money and compute.
+3. **It is an exciting time to build.** AI gives us a much faster spacecraft, and almost the entire universe of ideas is still unexplored.
+
+### Three Things I am Watching Closely
+
+1. **Verification outside of math and code.** Recent breakthroughs have mostly been in theory and software because we can quickly check them without leaving the computer. Physical experiments are still slow and expensive, and lots of startups are working in that space. What's a sign when physical AI is solved? I think it is when a humanoid factory starts assembling humanoids, fully autonomously. And those humanoids construct new factories autonomously to build more humanoids.
+2. **Chips, energy, and new architectures.** As shown above, the current setup is unlikely to get us to the theoretical maximum of knowledge -- the energy cost and money needed is just too high. I'm watching developments in energy, sample-efficient architecture (post-Transformer models?), and better chips.
+3. **Where startups fit between building and deploying the frontier.** Deploying the frontier (the FDE playbook) is booming right now, while "building the frontier" often gets treated as something only giant labs with massive clusters can do. If the space of useful knowledge really is this large, though, no single lab can search all of it. Is there space for a small startup here? I'm exploring what other startups are doing on this front.
+
+Feel free to reach out if you disagree, have thoughts or want to chat more. I will post edits to this post below as I learn more.
